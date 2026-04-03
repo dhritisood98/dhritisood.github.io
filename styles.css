@@ -173,8 +173,26 @@
     font-size: 0.9rem; text-align: left; padding: 1rem 1.2rem;
   }
   .gradient-blue { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+  .gradient-green { background: linear-gradient(135deg, #11998e, #38ef7d); }
   .gradient-purple { background: linear-gradient(135deg, #9b51e0, #6a11cb); }
   .gradient-orange { background: linear-gradient(135deg, #ff9966, #ff5e62); }
+
+  /* ===== Featured card (TransUnion capstone) ===== */
+  .card-featured {
+    border-color: rgba(110,231,255,.35);
+    box-shadow: 0 0 0 1px rgba(110,231,255,.15), var(--shadow);
+  }
+  .badge-capstone {
+    display: inline-block;
+    background: rgba(110,231,255,.12);
+    color: var(--accent);
+    border: 1px solid rgba(110,231,255,.35);
+    padding: .18rem .55rem;
+    border-radius: 999px;
+    font-size: .75rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
   
   /* ===== Education ===== */
   .edu {
